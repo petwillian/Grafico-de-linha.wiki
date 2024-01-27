@@ -1,0 +1,1 @@
+![](https://www.google.com/search?q=imagem&oq=imagem&gs_lcrp=EgZjaHJvbWUyDwgAEEUYORixAxjJAxiABDIGCAEQRRhAMgYIAhBFGDsyDggDEEUYJxg7GIAEGIoFMgwIBBAjGCcYgAQYigUyDQgFEAAYgwEYsQMYgAQyCggGEAAYsQMYgAQyCggHEAAYsQMYgATSAQk0MzU0ajBqMTWoAgCwAgA&sourceid=chrome&ie=UTF-8#vhid=627UEmcEUeoIkM&vssid=l)Welcome to the Grafico-de-linha wiki!
